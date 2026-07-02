@@ -1,0 +1,14 @@
+{
+  "devices": [
+    {
+      "name": "Boiler",
+      "host": "10.0.0.3",
+      "port": 47808
+    },
+    {
+      "name": "Valve",
+      "host": "10.0.0.4",
+      "port": 47808
+    }
+  ]
+}

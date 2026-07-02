@@ -1,0 +1,15 @@
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "tools/call",
+  "params": {
+    "name": "read_property",
+    "arguments": {
+      "host": "192.168.11.143",
+      "port": 47808,
+      "obj": "analogValue",
+      "instance": "1",
+      "prop": "presentValue"
+    }
+  }
+}

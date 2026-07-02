@@ -1,0 +1,11 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "read_property",
+  "params": {
+    "name": "MyDevice",
+    "obj": "analogValue",
+    "instance": "1",
+    "prop": "presentValue"
+  }
+}
